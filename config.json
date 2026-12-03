@@ -34,16 +34,8 @@
     },
     {
       "type": "svg",
-      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg",
-      "x": 48,
-      "y": 170,
-      "width": 40,
-      "height": 40
-    },
-    {
-      "type": "svg",
       "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg",
-      "x": 157,
+      "x": 48,
       "y": 170,
       "width": 40,
       "height": 40
@@ -51,7 +43,7 @@
     {
       "type": "svg",
       "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg",
-      "x": 266,
+      "x": 157,
       "y": 170,
       "width": 40,
       "height": 40
@@ -59,23 +51,7 @@
     {
       "type": "svg",
       "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg",
-      "x": 375,
-      "y": 170,
-      "width": 40,
-      "height": 40
-    },
-    {
-      "type": "svg",
-      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg",
-      "x": 485,
-      "y": 170,
-      "width": 40,
-      "height": 40
-    },
-    {
-      "type": "svg",
-      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg",
-      "x": 594,
+      "x": 266,
       "y": 170,
       "width": 40,
       "height": 40
@@ -83,72 +59,32 @@
     {
       "type": "svg",
       "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg",
-      "x": 703,
+      "x": 375,
       "y": 170,
-      "width": 40,
-      "height": 40
-    },
-    {
-      "type": "svg",
-      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/reactnative/reactnative-original-wordmark.svg",
-      "x": 812,
-      "y": 170,
-      "width": 40,
-      "height": 40
-    },
-    {
-      "type": "svg",
-      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg",
-      "x": 48,
-      "y": 230,
-      "width": 40,
-      "height": 40
-    },
-    {
-      "type": "svg",
-      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg",
-      "x": 157,
-      "y": 230,
       "width": 40,
       "height": 40
     },
     {
       "type": "svg",
       "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg",
-      "x": 266,
-      "y": 230,
-      "width": 40,
-      "height": 40
-    },
-    {
-      "type": "svg",
-      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg",
-      "x": 375,
-      "y": 230,
+      "x": 484,
+      "y": 170,
       "width": 40,
       "height": 40
     },
     {
       "type": "svg",
       "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg",
-      "x": 485,
-      "y": 230,
+      "x": 593,
+      "y": 170,
       "width": 40,
       "height": 40
     },
     {
       "type": "svg",
       "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg",
-      "x": 594,
-      "y": 230,
-      "width": 40,
-      "height": 40
-    },
-    {
-      "type": "svg",
-      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg",
-      "x": 703,
-      "y": 230,
+      "x": 702,
+      "y": 170,
       "width": 40,
       "height": 40
     },
@@ -156,7 +92,7 @@
       "type": "svg",
       "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg",
       "x": 812,
-      "y": 230,
+      "y": 170,
       "width": 40,
       "height": 40
     },

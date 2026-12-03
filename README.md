@@ -160,7 +160,7 @@ GitHub proxies profile images through **Camo** (~**5 MB** max). This app inlines
 | GIF animation | Usually **won’t animate** on GitHub inside this SVG; you’ll see a still frame |
 | Links inside the banner | Not clickable like normal README markdown — it’s one flat image |
 
-If Camo shows **Content length exceeded** or **Error Fetching Resource**, the composed SVG is too large or the API returned an error — shrink the background or check `/api/profile` in a browser.
+If Camo shows **Content length exceeded**, **Error Fetching Resource**, or **XML unclosed token**, open `/api/profile` in a browser first. If Vercel looks fine but GitHub doesn’t, Camo may be serving a truncated/cached copy — bump `?v=` on the profile README image URL.
 
 ---
 
